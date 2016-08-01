@@ -1,7 +1,9 @@
 #Fields
 * '''nameOfCategoryLabel:''' Defines the name of the category-field.
 * '''categoryPath:''' Defines the path to a text file, in which in every line a category-option is written.
-* '''allFieldsAndArts:''' Defines in a list, separated by semicolons which Fields are in the 
-* 
-* 
-* 
+* '''allFieldsAndArts:''' Defines in a list, separated by semicolons which fields are in the form. Each field is defined by the syntax "fieldname:fieldtype";
+* '''defaultValues:''' Describes default for fields. The syntax is very similar to the option before. But now you write instead of filetype the default value for the field. Some variables are supported here too. (More about to be implemented).
+* '''neededValues:''' Defines, which values are required for saving. These are just noted as a list separated by semicolons.
+#Formats
+* '''dateFormat:''' Defines the Format of the datePrint
+* '''timeFormat:'''
