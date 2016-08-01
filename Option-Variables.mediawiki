@@ -6,4 +6,4 @@
 * '''neededValues:''' Defines, which values are required for saving. These are just noted as a list separated by semicolons.
 #Formats
 * '''dateFormat:''' Defines the Format of the datePrint
-* '''timeFormat:''' Defines the Format of the TimeFormat
+* '''timeFormat:''' Defines the Format of the TimeFormat. Hint: The datetime-stamp is combined of both of them.
