@@ -1,7 +1,7 @@
 #Fields
-* '''nameOfCategoryLabel:''' Defines the name written in the Label 
-* 
-* 
+* '''nameOfCategoryLabel:''' Defines the name of the category-field.
+* '''categoryPath:''' Defines the path to a text file, in which in every line a category-option is written.
+* '''allFieldsAndArts:''' Defines in a list, separated by semicolons which Fields are in the 
 * 
 * 
 * 
